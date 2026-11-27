@@ -1,0 +1,105 @@
+vboxuser@ubuntu2604:~/Desktop$ mkdir task4
+vboxuser@ubuntu2604:~/Desktop$ cd task4
+vboxuser@ubuntu2604:~/Desktop/task4$ mkdir incoming teams archive temp
+vboxuser@ubuntu2604:~/Desktop/task4$ nano incoming/blue_draft.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ nano incoming/green_draft.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ sort incoming/blue_draft.txt
+
+Ani
+Boris
+Elena
+Maria
+vboxuser@ubuntu2604:~/Desktop/task4$ sort incoming/green_draft.txt
+
+Denis
+Georgi
+Petya
+Viktor
+vboxuser@ubuntu2604:~/Desktop/task4$ cp incoming/blue_draft.txt_original.txt
+cp: missing destination file operand after 'incoming/blue_draft.txt_original.txt'
+Try 'cp --help' for more information.
+vboxuser@ubuntu2604:~/Desktop/task4$ cp incoming/blue_draft.txt archive/blue_original.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ cp incoming/green_draft.txt archive/green_original.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ chmod 600 archive/blue_original.txt archive/green_original.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ ls -l archive
+total 8
+-rw------- 1 vboxuser vboxuser 23 Nov 27 08:57 blue_original.txt
+-rw------- 1 vboxuser vboxuser 27 Nov 27 08:58 green_original.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ mv incoming/blue_draft.txt teams/blue.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ mv incoming/green_draft.txt teams/green.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ nano teams/blue.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ nano teams/blue.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ nano teams/green.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ sort teams/green.txt
+Denis
+Elena
+Georgi
+Petya
+Viktor
+vboxuser@ubuntu2604:~/Desktop/task4$ sort teams/green.txt
+Denis
+Elena
+Georgi
+Petya
+Viktor
+vboxuser@ubuntu2604:~/Desktop/task4$ cp teams/blue.txt temp/blue.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ cp teams/green.txt temp/green.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ chmod 644 teams/blue.txt teams/green.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ ls -l teams
+total 8
+-rw-r--r-- 1 vboxuser vboxuser 17 Nov 27 09:04 blue.txt
+-rw-r--r-- 1 vboxuser vboxuser 32 Nov 27 09:04 green.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ nano teams-blue.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ nano teams/blue.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ sort teams/blue.txt
+
+Ani
+Boris
+Maria
+vboxuser@ubuntu2604:~/Desktop/task4$ sort teams/green.txt
+Denis
+Elena
+Georgi
+Petya
+Viktor
+vboxuser@ubuntu2604:~/Desktop/task4$ ls -l teams
+total 8
+-rw-r--r-- 1 vboxuser vboxuser 17 Nov 27 09:04 blue.txt
+-rw-r--r-- 1 vboxuser vboxuser 32 Nov 27 09:04 green.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ chmod o-r teams/green.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ rm temp/blue.txt temp/green.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ ls -A temp
+vboxuser@ubuntu2604:~/Desktop/task4$ ls -A incoming
+vboxuser@ubuntu2604:~/Desktop/task4$ rdmir temp incoming
+Command 'rdmir' not found, did you mean:
+  command 'rmdir' from deb coreutils-from-gnu (0.0.0~ubuntu25)
+  command 'rmdir' from deb coreutils-from-uutils (0.0.0~ubuntu25)
+  command 'rmdir' from deb coreutils-from-busybox (0.0.0~ubuntu25)
+  command 'rmdir' from deb coreutils-from-toybox (0.0.0~ubuntu25)
+  command 'rdmsr' from deb msr-tools (1.3+git20220805.7d78c80-1build1)
+Try: sudo apt install <deb name>
+vboxuser@ubuntu2604:~/Desktop/task4$ rmdir temp incoming
+vboxuser@ubuntu2604:~/Desktop/task4$ ls
+archive  teams
+vboxuser@ubuntu2604:~/Desktop/task4$ ls -l teams
+total 8
+-rw-r--r-- 1 vboxuser vboxuser 17 Nov 27 09:04 blue.txt
+-rw-r----- 1 vboxuser vboxuser 32 Nov 27 09:04 green.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ ls -l archive
+total 8
+-rw------- 1 vboxuser vboxuser 23 Nov 27 08:57 blue_original.txt
+-rw------- 1 vboxuser vboxuser 27 Nov 27 08:58 green_original.txt
+vboxuser@ubuntu2604:~/Desktop/task4$ sort archive/blue_original.txt
+
+Ani
+Boris
+Elena
+Maria
+vboxuser@ubuntu2604:~/Desktop/task4$ sort archive/green_original.txt
+
+Denis
+Georgi
+Petya
+Viktor
+vboxuser@ubuntu2604:~/Desktop/task4$ cd ..
+

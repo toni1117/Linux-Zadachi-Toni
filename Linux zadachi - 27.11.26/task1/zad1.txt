@@ -1,0 +1,29 @@
+vboxuser@ubuntu2604:~/Desktop$ mkdir task1
+vboxuser@ubuntu2604:~/Desktop$ cd task1
+vboxuser@ubuntu2604:~/Desktop/task1$ mkdir lessons
+vboxuser@ubuntu2604:~/Desktop/task1$ mkdir exercises
+vboxuser@ubuntu2604:~/Desktop/task1$ mkdir temp
+vboxuser@ubuntu2604:~/Desktop/task1$ ls
+exercises  lessons  temp
+vboxuser@ubuntu2604:~/Desktop/task1$ cd lessons
+vboxuser@ubuntu2604:~/Desktop/task1/lessons$ touch lesson1.txt lesson2.txt
+vboxuser@ubuntu2604:~/Desktop/task1/lessons$ ls
+lesson1.txt  lesson2.txt
+vboxuser@ubuntu2604:~/Desktop/task1/lessons$ cd ..
+vboxuser@ubuntu2604:~/Desktop/task1$ cd exercises
+vboxuser@ubuntu2604:~/Desktop/task1/exercises$ touch exercise1.txt exercise2.txt draft.txt
+vboxuser@ubuntu2604:~/Desktop/task1/exercises$ ls
+draft.txt  exercise1.txt  exercise2.txt
+vboxuser@ubuntu2604:~/Desktop/task1/exercises$ rm draft.txt
+vboxuser@ubuntu2604:~/Desktop/task1/exercises$ ls
+exercise1.txt  exercise2.txt
+vboxuser@ubuntu2604:~/Desktop/task1/exercises$ cd ..
+vboxuser@ubuntu2604:~/Desktop/task1$ rmdir temp
+vboxuser@ubuntu2604:~/Desktop/task1$ ls
+exercises  lessons
+vboxuser@ubuntu2604:~/Desktop/task1$ ls lessons
+lesson1.txt  lesson2.txt
+vboxuser@ubuntu2604:~/Desktop/task1$ ls exercises
+exercise1.txt  exercise2.txt
+vboxuser@ubuntu2604:~/Desktop/task1$ cd ..
+

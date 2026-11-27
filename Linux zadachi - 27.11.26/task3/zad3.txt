@@ -1,0 +1,55 @@
+vboxuser@ubuntu2604:~/Desktop$ mkdir task3
+vboxuser@ubuntu2604:~/Desktop$ cd task3
+vboxuser@ubuntu2604:~/Desktop/task3$ mkdir working shared private
+vboxuser@ubuntu2604:~/Desktop/task3$ nano working/participans.txt
+vboxuser@ubuntu2604:~/Desktop/task3$ sort working/participans.txt
+
+Anna
+Boris
+Elena
+Georgi
+Maria
+vboxuser@ubuntu2604:~/Desktop/task3$ cp working/participans.txt shared/club_list.txt
+vboxuser@ubuntu2604:~/Desktop/task3$ cp working/participans.txt private/club_backup.txt
+vboxuser@ubuntu2604:~/Desktop/task3$ ls -l working/participans.txt shared/club_list.txt private/club_backup.txt
+-rw-rw-r-- 1 vboxuser vboxuser 31 Nov 27 07:52 private/club_backup.txt
+-rw-rw-r-- 1 vboxuser vboxuser 31 Nov 27 07:51 shared/club_list.txt
+-rw-rw-r-- 1 vboxuser vboxuser 31 Nov 27 07:49 working/participans.txt
+vboxuser@ubuntu2604:~/Desktop/task3$ chmod u=rw,g=r,o=r shared/club_list.txt
+vboxuser@ubuntu2604:~/Desktop/task3$ chmod u=rw,g=,o= private/club_backup.txt
+vboxuser@ubuntu2604:~/Desktop/task3$ ls -l shared/club_list.txt private/club_backup.txt
+-rw------- 1 vboxuser vboxuser 31 Nov 27 07:52 private/club_backup.txt
+-rw-r--r-- 1 vboxuser vboxuser 31 Nov 27 07:51 shared/club_list.txt
+vboxuser@ubuntu2604:~/Desktop/task3$ nano working/participans.txt
+vboxuser@ubuntu2604:~/Desktop/task3$ cp working/participans.txt shared/club_list_updated.txt
+vboxuser@ubuntu2604:~/Desktop/task3$ chmod u=rw,g=r,o=r shared/club_list_updated.txt
+vboxuser@ubuntu2604:~/Desktop/task3$ ls -l shared/club_list_updated.txt
+-rw-r--r-- 1 vboxuser vboxuser 44 Nov 27 07:59 shared/club_list_updated.txt
+vboxuser@ubuntu2604:~/Desktop/task3$ rm shared/club_list.txt
+vboxuser@ubuntu2604:~/Desktop/task3$ mv shared/club_list_updated.txt shared/club_list.txt
+vboxuser@ubuntu2604:~/Desktop/task3$ ls -l shared private
+private:
+total 4
+-rw------- 1 vboxuser vboxuser 31 Nov 27 07:52 club_backup.txt
+
+shared:
+total 4
+-rw-r--r-- 1 vboxuser vboxuser 44 Nov 27 07:59 club_list.txt
+vboxuser@ubuntu2604:~/Desktop/task3$ sort shared/club_list.txt
+
+Anna
+Boris
+Elena
+Georgi
+Maria
+Petya
+Viktor
+vboxuser@ubuntu2604:~/Desktop/task3$ sort private/club_backup.txt
+
+Anna
+Boris
+Elena
+Georgi
+Maria
+vboxuser@ubuntu2604:~/Desktop/task3$ cd ..
+

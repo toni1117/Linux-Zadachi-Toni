@@ -1,0 +1,41 @@
+vboxuser@ubuntu2604:~/Desktop$ mkdir task2
+vboxuser@ubuntu2604:~/Desktop$ cd task2
+vboxuser@ubuntu2604:~/Desktop/task2$ mkdir work ready backup
+vboxuser@ubuntu2604:~/Desktop/task2$ cd work
+vboxuser@ubuntu2604:~/Desktop/task2/work$ touch plan.txt draft.txt
+vboxuser@ubuntu2604:~/Desktop/task2/work$ nano plan.txt
+vboxuser@ubuntu2604:~/Desktop/task2/work$ sort plan.txt
+
+Biology
+English
+Informatics
+Math
+vboxuser@ubuntu2604:~/Desktop/task2/work$ cp plan.txt ../backup/plan.txt
+vboxuser@ubuntu2604:~/Desktop/task2/work$ mv plan.txt week1.txt
+vboxuser@ubuntu2604:~/Desktop/task2/work$ nano week1.txt
+vboxuser@ubuntu2604:~/Desktop/task2/work$ mv week1.txt ../ready/week1.txt
+vboxuser@ubuntu2604:~/Desktop/task2/work$ rm draft.txt
+vboxuser@ubuntu2604:~/Desktop/task2/work$ ls
+vboxuser@ubuntu2604:~/Desktop/task2/work$ cd ..
+vboxuser@ubuntu2604:~/Desktop/task2$ rmdir work
+vboxuser@ubuntu2604:~/Desktop/task2$ ls
+backup  ready
+vboxuser@ubuntu2604:~/Desktop/task2$ ls ready
+week1.txt
+vboxuser@ubuntu2604:~/Desktop/task2$ ls backup
+plan.txt
+vboxuser@ubuntu2604:~/Desktop/task2$ sort ready/week1.txt
+
+Biology
+English
+History
+Informatics
+Math
+vboxuser@ubuntu2604:~/Desktop/task2$ sort backup/plan.txt
+
+Biology
+English
+Informatics
+Math
+vboxuser@ubuntu2604:~/Desktop/task2$ cd ..
+
